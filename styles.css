@@ -272,3 +272,56 @@
  #atencion.profile{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
  #atencion .atencion-carousel{width:min(100%,360px)!important;max-width:360px!important;height:450px!important;max-height:450px!important;justify-self:center!important}
 }
+
+
+/* Ajuste definitivo del carrusel de Atención Profesional */
+#atencion.profile{
+  grid-template-columns:minmax(0,400px) minmax(0,1fr)!important;
+  align-items:center!important;
+}
+#atencion .portrait.atencion-carousel{
+  width:100%!important;
+  max-width:400px!important;
+  height:500px!important;
+  aspect-ratio:4 / 5!important;
+  background:#f7f3f4!important;
+  background-image:none!important;
+  overflow:hidden!important;
+  border-radius:16px!important;
+}
+#atencion .atencion-slides,
+#atencion .atencion-slide{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+}
+#atencion .atencion-slide{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+#atencion .atencion-slide img{
+  position:relative!important;
+  inset:auto!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:#f7f3f4!important;
+}
+@media(max-width:760px){
+  #atencion.profile{grid-template-columns:minmax(0,1fr)!important}
+  #atencion .portrait.atencion-carousel{
+    width:min(100%,360px)!important;
+    max-width:360px!important;
+    height:450px!important;
+    justify-self:center!important;
+  }
+}
