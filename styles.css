@@ -143,61 +143,75 @@
 }
 
 
-/* Carrusel de atención: contenido limitado a la columna izquierda */
-.profile .portrait.atencion-carousel{
-  display:block;
+
+/* Carrusel VULVALAB: marco estable, imagen completa y sin recortes */
+#atencion.profile{
+  display:grid;
+  grid-template-columns:minmax(0,400px) minmax(0,1fr);
+  gap:clamp(24px,5vw,64px);
+  align-items:center;
+  overflow:hidden;
+}
+#atencion .atencion-carousel{
   position:relative;
-  width:min(100%,400px);
-  max-width:100%;
+  display:block;
+  width:100%;
+  max-width:400px;
   min-width:0;
-  height:auto;
-  aspect-ratio:4/5;
-  justify-self:start;
-  align-self:center;
+  height:500px;
   margin:0;
+  padding:0;
   overflow:hidden;
   box-sizing:border-box;
   border-radius:16px;
-  background:#f4f1f2;
-  color:inherit;
+  background:#f7f3f4;
 }
-.profile .atencion-slides,.profile .atencion-slide{
+#atencion .atencion-slides{
   position:absolute;
   inset:0;
   width:100%;
   height:100%;
-  margin:0;
 }
-.profile .atencion-slide{
+#atencion .atencion-slide{
+  position:absolute;
+  inset:0;
   display:flex;
   align-items:center;
   justify-content:center;
-  opacity:0;
-  transition:opacity .65s ease;
-  pointer-events:none;
-}
-.profile .atencion-slide.is-active{opacity:1;pointer-events:auto}
-.profile .atencion-slide img{
-  display:block;
   width:100%;
   height:100%;
+  margin:0;
+  padding:0;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .35s ease;
+}
+#atencion .atencion-slide.is-active{
+  opacity:1;
+  visibility:visible;
+}
+#atencion .atencion-slide img{
+  display:block;
+  width:auto;
+  height:auto;
   max-width:100%;
   max-height:100%;
   object-fit:contain;
   object-position:center;
 }
-.profile .atencion-carousel>small{
+#atencion .atencion-carousel>small{
+  position:absolute;
   z-index:2;
-  bottom:14px;
   left:14px;
+  bottom:14px;
   padding:7px 10px;
   border-radius:4px;
   background:#30212a99;
-  color:white;
+  color:#fff;
   font:700 9px 'DM Sans';
   letter-spacing:.16em;
 }
-.profile .atencion-dots{
+#atencion .atencion-dots{
   position:absolute;
   z-index:3;
   right:14px;
@@ -205,168 +219,29 @@
   display:flex;
   gap:7px;
 }
-.profile .atencion-dot{
-  width:8px;
-  height:8px;
+#atencion .atencion-dot{
+  width:9px;
+  height:9px;
   padding:0;
   border:1px solid #81747a;
   border-radius:50%;
   background:#ffffffb0;
   cursor:pointer;
 }
-.profile .atencion-dot.is-active{background:#81747a;transform:scale(1.25)}
-@media(max-width:650px){
-  .profile .portrait.atencion-carousel{
+#atencion .atencion-dot.is-active{
+  background:#e60078;
+  border-color:#e60078;
+  transform:scale(1.2);
+}
+@media(max-width:760px){
+  #atencion.profile{grid-template-columns:minmax(0,1fr);gap:28px}
+  #atencion .atencion-carousel{
     width:min(100%,360px);
-    aspect-ratio:4/5;
-    margin-inline:auto;
+    max-width:360px;
+    height:450px;
+    justify-self:center;
   }
 }
-@media(prefers-reduced-motion:reduce){.profile .atencion-slide{transition:none}}
-
-
-/* Atención profesional: foto completa dentro de un marco fijo, sin alterar el texto */
-#atencion.profile{
- display:grid!important;
- grid-template-columns:minmax(0,400px) minmax(0,1fr)!important;
- gap:clamp(24px,5vw,64px)!important;
- align-items:center!important;
- overflow:hidden!important;
+@media(prefers-reduced-motion:reduce){
+  #atencion .atencion-slide{transition:none}
 }
-#atencion .atencion-carousel{
- position:relative!important;display:block!important;
- width:100%!important;max-width:400px!important;min-width:0!important;
- height:500px!important;max-height:500px!important;
- margin:0!important;padding:0!important;box-sizing:border-box!important;
- overflow:hidden!important;border-radius:16px!important;
- background:#f7f3f4!important;
-}
-#atencion .atencion-slides,#atencion .atencion-slide{
- position:absolute!important;inset:0!important;
- width:100%!important;height:100%!important;
- margin:0!important;padding:0!important;
-}
-#atencion .atencion-slide{
- display:flex!important;align-items:center!important;justify-content:center!important;
- opacity:0;visibility:hidden;transition:opacity .45s ease;
-}
-#atencion .atencion-slide.is-active{opacity:1;visibility:visible}
-#atencion .atencion-slide img{
- position:absolute!important;inset:0!important;
- display:block!important;
- width:100%!important;height:100%!important;
- min-width:0!important;min-height:0!important;
- max-width:100%!important;max-height:100%!important;
- object-fit:contain!important;object-position:center center!important;
-}
-#atencion .atencion-carousel>small{
- position:absolute!important;z-index:6!important;left:14px!important;bottom:14px!important;
- padding:7px 10px!important;border-radius:4px!important;
- background:#30212a99!important;color:#fff!important;
- font:700 9px 'DM Sans'!important;letter-spacing:.16em!important;
-}
-#atencion .atencion-dots{position:absolute!important;z-index:7!important;right:14px!important;bottom:14px!important;display:flex!important;gap:7px!important}
-#atencion .atencion-dot{width:8px!important;height:8px!important;padding:0!important;border:1px solid #81747a!important;border-radius:50%!important;background:#ffffffb0!important;cursor:pointer!important}
-#atencion .atencion-dot.is-active{background:#81747a!important;transform:scale(1.25)}
-@media(max-width:760px){
- #atencion.profile{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
- #atencion .atencion-carousel{width:min(100%,360px)!important;max-width:360px!important;height:450px!important;max-height:450px!important;justify-self:center!important}
-}
-
-
-/* Ajuste definitivo del carrusel de Atención Profesional */
-#atencion.profile{
-  grid-template-columns:minmax(0,400px) minmax(0,1fr)!important;
-  align-items:center!important;
-}
-#atencion .portrait.atencion-carousel{
-  width:100%!important;
-  max-width:400px!important;
-  height:500px!important;
-  aspect-ratio:4 / 5!important;
-  background:#f7f3f4!important;
-  background-image:none!important;
-  overflow:hidden!important;
-  border-radius:16px!important;
-}
-#atencion .atencion-slides,
-#atencion .atencion-slide{
-  position:absolute!important;
-  inset:0!important;
-  width:100%!important;
-  height:100%!important;
-  margin:0!important;
-  padding:0!important;
-  border:0!important;
-}
-#atencion .atencion-slide{
-  display:flex!important;
-  align-items:center!important;
-  justify-content:center!important;
-}
-#atencion .atencion-slide img{
-  position:relative!important;
-  inset:auto!important;
-  display:block!important;
-  width:100%!important;
-  height:100%!important;
-  max-width:100%!important;
-  max-height:100%!important;
-  object-fit:contain!important;
-  object-position:center!important;
-  background:#f7f3f4!important;
-}
-@media(max-width:760px){
-  #atencion.profile{grid-template-columns:minmax(0,1fr)!important}
-  #atencion .portrait.atencion-carousel{
-    width:min(100%,360px)!important;
-    max-width:360px!important;
-    height:450px!important;
-    justify-self:center!important;
-  }
-}
-
-
-/* Corrección final: cada fotografía ocupa el marco completo manteniendo su proporción */
-#atencion .portrait.atencion-carousel{
-  display:block!important;
-  background:#fff!important;
-  background-image:none!important;
-}
-#atencion .atencion-slides{
-  position:absolute!important;
-  inset:0!important;
-  width:100%!important;
-  height:100%!important;
-  overflow:hidden!important;
-}
-#atencion .atencion-slide{
-  position:absolute!important;
-  inset:0!important;
-  width:100%!important;
-  height:100%!important;
-  margin:0!important;
-  padding:0!important;
-  display:block!important;
-  overflow:hidden!important;
-}
-#atencion .atencion-slide img{
-  position:absolute!important;
-  top:0!important;
-  right:0!important;
-  bottom:0!important;
-  left:0!important;
-  width:100%!important;
-  height:100%!important;
-  min-width:0!important;
-  min-height:0!important;
-  max-width:none!important;
-  max-height:none!important;
-  margin:0!important;
-  padding:0!important;
-  object-fit:contain!important;
-  object-position:50% 50%!important;
-  background:transparent!important;
-}
-#atencion .atencion-slide:not(.is-active){opacity:0!important;visibility:hidden!important}
-#atencion .atencion-slide.is-active{opacity:1!important;visibility:visible!important}
