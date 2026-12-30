@@ -104,3 +104,15 @@
   .qr-link{width:96px;max-width:96px}
   .qr-link img{width:88px}
 }
+
+/* TikTok: fijar el icono al mismo tamaño visual que Instagram */
+.contact .social-button.tiktok-button svg{
+  display:block!important;
+  width:16px!important;
+  height:16px!important;
+  min-width:16px!important;
+  max-width:16px!important;
+  min-height:16px!important;
+  max-height:16px!important;
+  flex:0 0 16px!important;
+}
