@@ -88,3 +88,9 @@
 .contact .social-button b{font-size:11px}
 .contact .private-card .btn{font-size:11px;padding:12px 15px}
 @media(max-width:700px){.teamwork.section{padding-top:14px;padding-bottom:40px}.teamwork-accordion>summary{padding:16px 14px}.teamwork-accordion>summary strong{font-size:17px}.teamwork-content{padding:18px 14px}.osde-card{grid-template-columns:1fr 86px;min-height:0}.qr-link{width:82px;max-width:82px}.qr-link img{width:74px}.contact .social-button{font-size:11px;min-height:34px;padding:6px 9px}.contact .social-button svg{width:15px;height:15px}}
+
+/* Acceso directo a turnos */
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.hero-actions .btn{margin-top:20px}
+.hero-actions .hero-booking{background:transparent;color:#fff;border:1px solid #ffffffb8}
+.hero-actions .hero-booking:hover{background:#ffffff20}
