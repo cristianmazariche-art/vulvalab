@@ -70,3 +70,21 @@
 .qr-link{max-width:118px;justify-self:center}
 .osde-card{grid-template-columns:1fr 125px}
 @media(max-width:700px){.teamwork{padding-top:30px;padding-bottom:30px}.teamwork-accordion>summary{padding:18px 16px}.teamwork-content{padding:20px 16px}.teamwork-content .teamwork-intro{grid-template-columns:1fr;gap:15px}.teamwork-content .teamwork-grid{grid-template-columns:1fr}.teamwork-content .teamwork-partnership{grid-template-columns:1fr}.osde-card{grid-template-columns:1fr 104px}.qr-link{max-width:104px}.contact .social-button{flex:0 0 auto;min-width:125px}}
+
+/* Corrección final de escala y ubicación del desplegable */
+.teamwork.section{padding-top:22px;padding-bottom:55px;background:#fff}
+.teamwork-accordion>summary{padding:18px 24px;gap:16px}
+.teamwork-accordion>summary>span{gap:4px}
+.teamwork-accordion>summary strong{font-size:19px}
+.teamwork-accordion>summary em{font:600 12px 'DM Sans',sans-serif;color:var(--pink);font-style:normal}
+.teamwork-accordion .kicker{font-size:9px}
+.teamwork-content{padding:24px}
+.qr-link{width:96px;max-width:96px;padding:4px}
+.qr-link img{width:88px;max-width:100%;height:auto}
+.osde-card{grid-template-columns:1fr 100px;min-height:260px}
+.contact .social-buttons{gap:10px}
+.contact .social-button{min-width:0;min-height:36px;padding:7px 10px;gap:7px;border-radius:8px;font-size:11px}
+.contact .social-button svg{width:16px;height:16px}
+.contact .social-button b{font-size:11px}
+.contact .private-card .btn{font-size:11px;padding:12px 15px}
+@media(max-width:700px){.teamwork.section{padding-top:14px;padding-bottom:40px}.teamwork-accordion>summary{padding:16px 14px}.teamwork-accordion>summary strong{font-size:17px}.teamwork-content{padding:18px 14px}.osde-card{grid-template-columns:1fr 86px;min-height:0}.qr-link{width:82px;max-width:82px}.qr-link img{width:74px}.contact .social-button{font-size:11px;min-height:34px;padding:6px 9px}.contact .social-button svg{width:15px;height:15px}}
