@@ -325,3 +325,48 @@
     justify-self:center!important;
   }
 }
+
+
+/* Corrección final: cada fotografía ocupa el marco completo manteniendo su proporción */
+#atencion .portrait.atencion-carousel{
+  display:block!important;
+  background:#fff!important;
+  background-image:none!important;
+}
+#atencion .atencion-slides{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  overflow:hidden!important;
+}
+#atencion .atencion-slide{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  margin:0!important;
+  padding:0!important;
+  display:block!important;
+  overflow:hidden!important;
+}
+#atencion .atencion-slide img{
+  position:absolute!important;
+  top:0!important;
+  right:0!important;
+  bottom:0!important;
+  left:0!important;
+  width:100%!important;
+  height:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  max-width:none!important;
+  max-height:none!important;
+  margin:0!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:50% 50%!important;
+  background:transparent!important;
+}
+#atencion .atencion-slide:not(.is-active){opacity:0!important;visibility:hidden!important}
+#atencion .atencion-slide.is-active{opacity:1!important;visibility:visible!important}
