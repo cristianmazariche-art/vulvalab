@@ -48,3 +48,25 @@
 .teamwork-copy a{display:inline-block;color:#fff;font-size:12px;font-weight:700;margin-top:20px;padding-bottom:5px;border-bottom:1px solid #ffc1d5}
 .teamwork-note{font-size:11px;color:#9a8790;margin:18px 0 0}
 @media(max-width:700px){.teamwork-intro{grid-template-columns:1fr;gap:20px}.teamwork-grid{grid-template-columns:1fr;margin-top:30px}.team-discipline{min-height:0;padding:25px}.teamwork-partnership{grid-template-columns:1fr;gap:20px;padding:28px 22px}.teamwork-brands{justify-content:flex-start}.teamwork-copy h3{font-size:24px}}
+
+/* Ajustes de jerarquía visual: acordeón interdisciplinario y accesos */
+.teamwork{padding-top:42px;padding-bottom:42px}
+.teamwork-accordion{border:1px solid #eadde2;border-radius:16px;background:#fff;overflow:hidden}
+.teamwork-accordion>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 28px}
+.teamwork-accordion>summary::-webkit-details-marker{display:none}
+.teamwork-accordion>summary>span{display:flex;flex-direction:column;gap:8px}
+.teamwork-accordion>summary strong{font:700 clamp(18px,2.2vw,25px)/1.25 Manrope;color:var(--ink)}
+.accordion-plus{width:34px;height:34px;flex:none;border:1px solid #e8b8ca;border-radius:50%;display:grid;place-items:center;color:var(--pink);font:400 25px/1 'DM Sans';transition:transform .2s,background .2s}
+.teamwork-accordion[open]>summary{border-bottom:1px solid #eadde2;background:#fffafa}
+.teamwork-accordion[open] .accordion-plus{transform:rotate(45deg);background:#f8d5e2}
+.teamwork-content{padding:28px}
+.teamwork-content .teamwork-intro{margin-top:0}
+.teamwork-content .teamwork-grid{margin-top:30px}
+.contact .social-button{min-width:0;width:auto;min-height:42px;padding:8px 12px;gap:8px;border-radius:9px;font-size:12px}
+.contact .social-button svg{width:18px;height:18px}
+.contact .social-button b{font-size:13px}
+.contact .social-heading{font-size:9px;margin-bottom:12px}
+.contact-social{margin-top:34px;padding-top:20px}
+.qr-link{max-width:118px;justify-self:center}
+.osde-card{grid-template-columns:1fr 125px}
+@media(max-width:700px){.teamwork{padding-top:30px;padding-bottom:30px}.teamwork-accordion>summary{padding:18px 16px}.teamwork-content{padding:20px 16px}.teamwork-content .teamwork-intro{grid-template-columns:1fr;gap:15px}.teamwork-content .teamwork-grid{grid-template-columns:1fr}.teamwork-content .teamwork-partnership{grid-template-columns:1fr}.osde-card{grid-template-columns:1fr 104px}.qr-link{max-width:104px}.contact .social-button{flex:0 0 auto;min-width:125px}}
