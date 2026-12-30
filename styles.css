@@ -3,7 +3,7 @@
 /* Opciones de turnos: OSDE y consulta particular */
 .booking-options{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:38px;max-width:980px}
 .booking-card{border:1px solid #ffffff35;border-radius:22px;padding:30px;min-height:350px;display:flex;flex-direction:column;align-items:flex-start}
-.osde-card{background:#fff;color:#30212a;display:grid;grid-template-columns:1fr 190px;column-gap:24px;align-items:center}
+.osde-card{background:#fff;color:#30212a;display:grid;grid-template-columns:1fr 145px;column-gap:24px;align-items:center;min-height:300px}
 .booking-eyebrow{font-size:10px;letter-spacing:.16em;font-weight:800;color:var(--pink)}
 .booking-card h3{font:800 clamp(24px,2.4vw,32px)/1.15 Manrope;letter-spacing:-.04em;margin:12px 0}
 .booking-card p{font-size:13px;color:#786a71;max-width:330px;margin:0}
@@ -16,6 +16,12 @@
 .private-card p{color:#ffe4ed;max-width:390px}
 .private-card .btn{margin-top:26px;background:#fff;color:var(--pink);padding:15px 20px}
 .booking-number{font-size:11px;color:#ffffffb8;margin-top:12px;letter-spacing:.06em}
-.contact-social{display:flex;gap:28px;margin-top:42px}
-.contact-social a{display:inline-block;border-bottom:1px solid var(--rose);padding-bottom:7px;font-size:13px}
-@media(max-width:700px){.booking-options{grid-template-columns:1fr;gap:15px}.booking-card{min-height:0;padding:24px}.osde-card{grid-template-columns:1fr 128px;column-gap:15px}.booking-card h3{font-size:25px}.qr-text-link{margin-top:18px}.private-card{padding:30px 24px}.private-card .btn{font-size:11px}.contact-social{margin-top:32px}}
+.contact-social{border-top:1px solid #ffffff35;margin-top:48px;padding-top:26px;max-width:980px}
+.social-heading{display:block;color:#ffc1d5;font-size:10px;font-weight:800;letter-spacing:.18em;margin-bottom:16px}
+.social-buttons{display:flex;flex-wrap:wrap;gap:14px}
+.social-button{display:inline-flex;align-items:center;gap:11px;min-width:172px;padding:13px 17px;border:1px solid #ffffff75;border-radius:13px;background:#ffffff0d;color:#fff;font-size:13px;font-weight:700;transition:background .2s,transform .2s}
+.social-button:hover{background:#ffffff22;transform:translateY(-2px)}
+.social-button svg{width:23px;height:23px;flex:none}
+.social-button b{margin-left:auto;font-size:16px;color:#ffc1d5}
+.instagram-button svg{color:#ffb7d0}.tiktok-button svg{color:#fff}
+@media(max-width:700px){.booking-options{grid-template-columns:1fr;gap:15px}.booking-card{min-height:0;padding:24px}.osde-card{grid-template-columns:1fr 112px;column-gap:15px;min-height:0}.booking-card h3{font-size:25px}.qr-text-link{margin-top:18px}.private-card{padding:30px 24px}.private-card .btn{font-size:11px}.contact-social{margin-top:36px;padding-top:22px}.social-buttons{gap:10px}.social-button{min-width:0;flex:1;padding:12px 13px}}
