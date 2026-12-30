@@ -25,3 +25,26 @@
 .social-button b{margin-left:auto;font-size:16px;color:#ffc1d5}
 .instagram-button svg{color:#ffb7d0}.tiktok-button svg{color:#fff}
 @media(max-width:700px){.booking-options{grid-template-columns:1fr;gap:15px}.booking-card{min-height:0;padding:24px}.osde-card{grid-template-columns:1fr 112px;column-gap:15px;min-height:0}.booking-card h3{font-size:25px}.qr-text-link{margin-top:18px}.private-card{padding:30px 24px}.private-card .btn{font-size:11px}.contact-social{margin-top:36px;padding-top:22px}.social-buttons{gap:10px}.social-button{min-width:0;flex:1;padding:12px 13px}}
+
+/* Trabajo interdisciplinario VULVALAB x Mazariche */
+.teamwork{background:#fff;color:var(--ink)}
+.teamwork-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:9%;align-items:end;margin-top:34px}
+.teamwork-intro h2{font:800 clamp(36px,4.5vw,57px)/1.13 Manrope;letter-spacing:-.05em;margin:0}
+.teamwork-intro h2 em{font-style:normal;color:var(--pink)}
+.teamwork-intro>p{font-size:15px;color:var(--muted);max-width:480px;margin:0 0 5px}
+.teamwork-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:48px}
+.team-discipline{padding:30px;border-radius:18px;min-height:250px}
+.team-discipline.medical{background:#f8d5e2;color:#8e174f}
+.team-discipline.physical{background:#e9d9ef;color:#663e72}
+.team-icon{display:block;font:56px/1 Manrope;opacity:.6;margin-bottom:18px}
+.team-discipline small{font-size:9px;font-weight:800;letter-spacing:.17em}
+.team-discipline h3{font:800 25px/1.15 Manrope;margin:10px 0}
+.team-discipline p{font-size:13px;line-height:1.7;max-width:480px;margin:0}
+.teamwork-partnership{display:grid;grid-template-columns:.72fr 1.28fr;gap:35px;align-items:center;background:linear-gradient(120deg,#d90070,#ed347b 60%,#f05e49);color:#fff;border-radius:20px;padding:38px;margin-top:18px}
+.teamwork-brands{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font:800 clamp(14px,1.7vw,21px) Manrope;letter-spacing:.08em}
+.teamwork-brands b{font-size:26px;color:#ffc1d5}
+.teamwork-copy h3{font:800 27px/1.15 Manrope;letter-spacing:-.03em;margin:0 0 13px}
+.teamwork-copy p{font-size:13px;color:#ffe4ed;margin:0;line-height:1.75}
+.teamwork-copy a{display:inline-block;color:#fff;font-size:12px;font-weight:700;margin-top:20px;padding-bottom:5px;border-bottom:1px solid #ffc1d5}
+.teamwork-note{font-size:11px;color:#9a8790;margin:18px 0 0}
+@media(max-width:700px){.teamwork-intro{grid-template-columns:1fr;gap:20px}.teamwork-grid{grid-template-columns:1fr;margin-top:30px}.team-discipline{min-height:0;padding:25px}.teamwork-partnership{grid-template-columns:1fr;gap:20px;padding:28px 22px}.teamwork-brands{justify-content:flex-start}.teamwork-copy h3{font-size:24px}}
